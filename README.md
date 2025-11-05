@@ -498,8 +498,8 @@ If you use Prompt2Data in your research or project, please cite:
 
 ```bibtex
 @software{prompt2data,
-  author = {Asutosh Nanda},
-  title = {Prompt2Data: AI-Powered Synthetic Dataset Generation},
+  author = {Asutosha Nanda},
+  title = {Prompt2Data},
   url = {https://github.com/AsutoshaNanda/Prompt2Data},
   year = {2024}
 }
