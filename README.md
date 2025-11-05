@@ -501,7 +501,7 @@ If you use Prompt2Data in your research or project, please cite:
   author = {Asutosha Nanda},
   title = {Prompt2Data},
   url = {https://github.com/AsutoshaNanda/Prompt2Data},
-  year = {2024}
+  year = {2025}
 }
 ```
 
